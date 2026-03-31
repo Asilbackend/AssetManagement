@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Asset Dashboard</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: #0f172a;
+            color: #e2e8f0;
+        }
+
+        .container {
+            padding: 20px;
+        }
+
+        h1 {
+            margin-bottom: 20px;
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 15px;
+            margin-bottom: 20px;
+        }
+
+        .card {
+            background: #1e293b;
+            padding: 15px;
+            border-radius: 10px;
+        }
+
+        .card h2 {
+            margin: 0;
+            font-size: 14px;
+            color: #94a3b8;
+        }
+
+        .card p {
+            font-size: 22px;
+            margin: 10px 0 0;
+            font-weight: bold;
+        }
+
+        .section {
+            display: grid;
+            grid-template-columns: 2fr 1fr;
+            gap: 20px;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+
+        th, td {
+            padding: 10px;
+            border-bottom: 1px solid #334155;
+        }
+
+        .badge {
+            padding: 3px 8px;
+            border-radius: 5px;
+            font-size: 12px;
+        }
+
+        .high {
+            background: #ef4444;
+        }
+
+        .medium {
+            background: #f59e0b;
+        }
+
+        .low {
+            background: #22c55e;
+        }
+
+        .bar {
+            height: 10px;
+            background: #334155;
+            border-radius: 5px;
+            overflow: hidden;
+            margin-bottom: 10px;
+        }
+
+        .bar-fill {
+            height: 100%;
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="container">
+    <h1>Asset Management Dashboard</h1>
+
+    <div class="grid">
+        <div class="card">
+            <h2>Total Assets</h2>
+            <p id="total"></p>
+        </div>
+        <div class="card">
+            <h2>Online</h2>
+            <p id="online"></p>
+        </div>
+        <div class="card">
+            <h2>Workstations</h2>
+            <p id="workstations"></p>
+        </div>
+        <div class="card">
+            <h2>Servers</h2>
+            <p id="servers"></p>
+        </div>
+    </div>
+
+    <div class="section">
+        <div class="card">
+            <h2>Top Risk Assets</h2>
+            <table>
+                <thead>
+                <tr>
+                    <th>Hostname</th>
+                    <th>IP</th>
+                    <th>Risk</th>
+                    <th>Level</th>
+                </tr>
+                </thead>
+                <tbody id="topRisk"></tbody>
+            </table>
+        </div>
+
+        <div class="card">
+            <h2>Risk Distribution</h2>
+
+            <p>Medium</p>
+            <div class="bar">
+                <div id="mediumBar" class="bar-fill" style="background:#f59e0b"></div>
+            </div>
+
+            <p>Low</p>
+            <div class="bar">
+                <div id="lowBar" class="bar-fill" style="background:#22c55e"></div>
+            </div>
+
+            <h2>Regions</h2>
+            <div id="regions"></div>
+        </div>
+    </div>
+</div>
+
+<script>
+
+    // JSON DATA (to‘g‘ridan-to‘g‘ri ishlatiladi)
+    const data = {
+        "assets": {
+            "total": 20,
+            "online": 20,
+            "offline": 0,
+            "riskDistribution": {
+                "critical": "0",
+                "high": "0",
+                "medium": "11",
+                "low": "9"
+            },
+            "byType": [
+                {"type": "workstation", "count": "11"},
+                {"type": "server", "count": "9"}
+            ],
+            "topRisk": [
+                {
+                    "hostname": "anguished-dependency.info",
+                    "ipAddress": "36.186.168.139",
+                    "riskScore": 56,
+                    "criticality": "high"
+                },
+                {
+                    "hostname": "snappy-legend.com",
+                    "ipAddress": "165.47.207.2",
+                    "riskScore": 49,
+                    "criticality": "medium"
+                },
+                {"hostname": "intrepid-igloo.net", "ipAddress": "12.187.111.47", "riskScore": 45, "criticality": "low"},
+                {
+                    "hostname": "handy-intent.org",
+                    "ipAddress": "abc7:2a31:eef3:aa0e:6af5:ca79:7a0d:7cee",
+                    "riskScore": 45,
+                    "criticality": "low"
+                },
+                {"hostname": "lavish-smog.info", "ipAddress": "127.53.85.145", "riskScore": 44, "criticality": "medium"}
+            ]
+        },
+        "byRegion": [
+            {"region": "Toshkent viloyati", "total": "7", "avgRisk": "33.28"},
+            {"region": "Toshkent shahri", "total": "13", "avgRisk": "33.07"}
+        ]
+    };
+
+    // KPI
+    document.getElementById("total").innerText = data.assets.total;
+    document.getElementById("online").innerText = data.assets.online;
+
+    const workstation = data.assets.byType.find(x => x.type === "workstation");
+    const server = data.assets.byType.find(x => x.type === "server");
+
+    document.getElementById("workstations").innerText = workstation.count;
+    document.getElementById("servers").innerText = server.count;
+
+    // Top Risk Table
+    const topRiskEl = document.getElementById("topRisk");
+
+    data.assets.topRisk.forEach(a => {
+        topRiskEl.innerHTML += `
+        <tr>
+            <td>${a.hostname}</td>
+            <td>${a.ipAddress}</td>
+            <td>${a.riskScore}</td>
+            <td><span class="badge ${a.criticality}">${a.criticality}</span></td>
+        </tr>
+    `;
+    });
+
+    // Risk Distribution
+    const total = data.assets.total;
+    const medium = parseInt(data.assets.riskDistribution.medium);
+    const low = parseInt(data.assets.riskDistribution.low);
+
+    document.getElementById("mediumBar").style.width = (medium / total * 100) + "%";
+    document.getElementById("lowBar").style.width = (low / total * 100) + "%";
+
+    // Regions
+    const regionEl = document.getElementById("regions");
+
+    data.byRegion.forEach(r => {
+        regionEl.innerHTML += `
+        <p>${r.region} (${r.total})</p>
+        <div class="bar">
+            <div class="bar-fill" style="width:${r.avgRisk}%; background:#3b82f6"></div>
+        </div>
+    `;
+    });
+
+</script>
+
+</body>
+</html>

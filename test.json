@@ -1,0 +1,313 @@
+{
+  "assets": {
+    "total": 20,
+    "online": 20,
+    "offline": 0,
+    "riskDistribution": {
+      "critical": "0",
+      "high": "0",
+      "medium": "0",
+      "low": "20"
+    },
+    "byType": [
+      {
+        "type": "workstation",
+        "count": "6"
+      },
+      {
+        "type": "cloud",
+        "count": "10"
+      },
+      {
+        "type": "server",
+        "count": "4"
+      }
+    ],
+    "topRisk": [
+      {
+        "id": "32ac271f-bc32-4c86-8937-a47939a0ee34",
+        "createdAt": "2026-03-19T09:31:20.624Z",
+        "updatedAt": "2026-03-19T09:31:20.624Z",
+        "assetCode": "bitter-marketplace",
+        "hostname": "pale-coliseum.com",
+        "ipAddress": "b5e4:0c5e:ed70:cdeb:6ba2:a1dc:ee71:f4c3",
+        "macAddress": "95:25:a4:60:7e:8d",
+        "type": "workstation",
+        "os": "6.12.17",
+        "osVersion": "3.15.13",
+        "status": "online",
+        "criticality": "medium",
+        "riskScore": 0,
+        "isInternetFacing": false,
+        "department": "Industrial",
+        "regionId": "d7c0cc97-fbdf-4e70-8ce9-9a37f108dfa6",
+        "region": {
+          "id": "d7c0cc97-fbdf-4e70-8ce9-9a37f108dfa6",
+          "createdAt": "2026-03-19T09:27:52.794Z",
+          "updatedAt": "2026-03-19T09:27:52.794Z",
+          "name": "Toshkent shahri",
+          "code": "TSH"
+        },
+        "districtId": "ca1d55d8-f95b-4e05-9690-f0fa299325f9",
+        "ownerId": null
+      },
+      {
+        "id": "4ed6e565-57e6-4816-aa5f-6fce553b2a32",
+        "createdAt": "2026-03-19T09:31:20.515Z",
+        "updatedAt": "2026-03-19T09:31:20.515Z",
+        "assetCode": "which-reasoning",
+        "hostname": "hopeful-developmental.com",
+        "ipAddress": "130.203.12.193",
+        "macAddress": "19:54:fc:b8:ea:1b",
+        "type": "cloud",
+        "os": "0.15.13",
+        "osVersion": "0.16.2",
+        "status": "online",
+        "criticality": "medium",
+        "riskScore": 0,
+        "isInternetFacing": true,
+        "department": "Home",
+        "regionId": "d7c0cc97-fbdf-4e70-8ce9-9a37f108dfa6",
+        "region": {
+          "id": "d7c0cc97-fbdf-4e70-8ce9-9a37f108dfa6",
+          "createdAt": "2026-03-19T09:27:52.794Z",
+          "updatedAt": "2026-03-19T09:27:52.794Z",
+          "name": "Toshkent shahri",
+          "code": "TSH"
+        },
+        "districtId": "364412f8-6ba5-4975-9f34-f6f59ab8498b",
+        "ownerId": null
+      },
+      {
+        "id": "0dd40040-f349-4f6c-b426-74556035eed9",
+        "createdAt": "2026-03-19T09:31:20.458Z",
+        "updatedAt": "2026-03-19T09:31:20.458Z",
+        "assetCode": "gray-underneath",
+        "hostname": "small-chairperson.net",
+        "ipAddress": "151.141.13.42",
+        "macAddress": "96:a5:63:b7:27:62",
+        "type": "cloud",
+        "os": "1.5.8",
+        "osVersion": "2.5.2",
+        "status": "online",
+        "criticality": "high",
+        "riskScore": 0,
+        "isInternetFacing": true,
+        "department": "Computers",
+        "regionId": "d7c0cc97-fbdf-4e70-8ce9-9a37f108dfa6",
+        "region": {
+          "id": "d7c0cc97-fbdf-4e70-8ce9-9a37f108dfa6",
+          "createdAt": "2026-03-19T09:27:52.794Z",
+          "updatedAt": "2026-03-19T09:27:52.794Z",
+          "name": "Toshkent shahri",
+          "code": "TSH"
+        },
+        "districtId": "d418539f-ea08-4006-bef5-4d843b9c50bd",
+        "ownerId": null
+      },
+      {
+        "id": "36618b63-011b-4520-93be-8a59d4888ae8",
+        "createdAt": "2026-03-19T09:31:20.267Z",
+        "updatedAt": "2026-03-19T09:31:20.267Z",
+        "assetCode": "whispered-castanet",
+        "hostname": "hefty-awareness.name",
+        "ipAddress": "c806:34d6:a38a:9db3:ebee:b2eb:f5f0:a820",
+        "macAddress": "b6:9c:8c:d6:c9:ca",
+        "type": "workstation",
+        "os": "9.1.13",
+        "osVersion": "6.5.8",
+        "status": "online",
+        "criticality": "high",
+        "riskScore": 0,
+        "isInternetFacing": true,
+        "department": "Toys",
+        "regionId": "d7c0cc97-fbdf-4e70-8ce9-9a37f108dfa6",
+        "region": {
+          "id": "d7c0cc97-fbdf-4e70-8ce9-9a37f108dfa6",
+          "createdAt": "2026-03-19T09:27:52.794Z",
+          "updatedAt": "2026-03-19T09:27:52.794Z",
+          "name": "Toshkent shahri",
+          "code": "TSH"
+        },
+        "districtId": "e6a33d2b-2f4c-41ed-b278-c5f8c9759ac6",
+        "ownerId": null
+      },
+      {
+        "id": "626a0a9a-647c-4ec5-9df8-df9cc9683a98",
+        "createdAt": "2026-03-19T09:31:20.103Z",
+        "updatedAt": "2026-03-19T09:31:20.103Z",
+        "assetCode": "wordy-importance",
+        "hostname": "fond-numeracy.name",
+        "ipAddress": "203.191.147.227",
+        "macAddress": "d0:dd:05:1f:f4:c7",
+        "type": "workstation",
+        "os": "8.5.0",
+        "osVersion": "7.6.14",
+        "status": "online",
+        "criticality": "medium",
+        "riskScore": 0,
+        "isInternetFacing": true,
+        "department": "Music",
+        "regionId": "d7c0cc97-fbdf-4e70-8ce9-9a37f108dfa6",
+        "region": {
+          "id": "d7c0cc97-fbdf-4e70-8ce9-9a37f108dfa6",
+          "createdAt": "2026-03-19T09:27:52.794Z",
+          "updatedAt": "2026-03-19T09:27:52.794Z",
+          "name": "Toshkent shahri",
+          "code": "TSH"
+        },
+        "districtId": "70ebf392-0454-43d0-8bff-70dbf297393a",
+        "ownerId": null
+      },
+      {
+        "id": "1f1a22f9-1c31-400e-b81e-63e4cb49c316",
+        "createdAt": "2026-03-19T09:31:19.930Z",
+        "updatedAt": "2026-03-19T09:31:19.930Z",
+        "assetCode": "impeccable-ownership",
+        "hostname": "nutritious-octave.org",
+        "ipAddress": "84.111.181.203",
+        "macAddress": "91:36:52:bc:75:c4",
+        "type": "cloud",
+        "os": "3.18.7",
+        "osVersion": "8.19.2",
+        "status": "online",
+        "criticality": "high",
+        "riskScore": 0,
+        "isInternetFacing": false,
+        "department": "Health",
+        "regionId": "d7c0cc97-fbdf-4e70-8ce9-9a37f108dfa6",
+        "region": {
+          "id": "d7c0cc97-fbdf-4e70-8ce9-9a37f108dfa6",
+          "createdAt": "2026-03-19T09:27:52.794Z",
+          "updatedAt": "2026-03-19T09:27:52.794Z",
+          "name": "Toshkent shahri",
+          "code": "TSH"
+        },
+        "districtId": "364412f8-6ba5-4975-9f34-f6f59ab8498b",
+        "ownerId": null
+      },
+      {
+        "id": "59463f7e-cae6-4ce3-9a7d-b43ea9861286",
+        "createdAt": "2026-03-19T09:31:20.409Z",
+        "updatedAt": "2026-03-19T09:31:20.409Z",
+        "assetCode": "simple-hunger",
+        "hostname": "live-lotion.name",
+        "ipAddress": "b1e9:ccba:1727:2bbe:cfe3:652b:030c:bff3",
+        "macAddress": "0f:39:c5:ef:37:f3",
+        "type": "cloud",
+        "os": "1.18.8",
+        "osVersion": "0.20.20",
+        "status": "online",
+        "criticality": "high",
+        "riskScore": 0,
+        "isInternetFacing": true,
+        "department": "Health",
+        "regionId": "c6ae3559-1efe-49d8-9b25-57597bdbc816",
+        "region": {
+          "id": "c6ae3559-1efe-49d8-9b25-57597bdbc816",
+          "createdAt": "2026-03-19T09:27:52.885Z",
+          "updatedAt": "2026-03-19T09:27:52.885Z",
+          "name": "Toshkent viloyati",
+          "code": "TO"
+        },
+        "districtId": "283e097d-6655-43da-b5bf-3c44bc41c55d",
+        "ownerId": null
+      },
+      {
+        "id": "330ab13a-19b0-4783-a0a1-34acd7290e6f",
+        "createdAt": "2026-03-19T09:31:20.189Z",
+        "updatedAt": "2026-03-19T09:31:20.189Z",
+        "assetCode": "twin-marksman",
+        "hostname": "familiar-sonata.name",
+        "ipAddress": "90a2:ec5a:0ee4:cd3f:bfe5:12bc:da4f:f0c6",
+        "macAddress": "c7:47:6a:12:fc:90",
+        "type": "cloud",
+        "os": "5.12.0",
+        "osVersion": "4.6.16",
+        "status": "online",
+        "criticality": "medium",
+        "riskScore": 0,
+        "isInternetFacing": true,
+        "department": "Games",
+        "regionId": "c6ae3559-1efe-49d8-9b25-57597bdbc816",
+        "region": {
+          "id": "c6ae3559-1efe-49d8-9b25-57597bdbc816",
+          "createdAt": "2026-03-19T09:27:52.885Z",
+          "updatedAt": "2026-03-19T09:27:52.885Z",
+          "name": "Toshkent viloyati",
+          "code": "TO"
+        },
+        "districtId": "0ea65d35-78c5-4df0-8e72-1a22e579a6c3",
+        "ownerId": null
+      },
+      {
+        "id": "06ae12ce-bd18-4f61-982d-b351b72e0a8f",
+        "createdAt": "2026-03-19T09:31:20.054Z",
+        "updatedAt": "2026-03-19T09:31:20.054Z",
+        "assetCode": "turbulent-interchange",
+        "hostname": "useless-nephew.biz",
+        "ipAddress": "197.143.140.19",
+        "macAddress": "1d:f3:43:ce:fa:fe",
+        "type": "cloud",
+        "os": "0.9.2",
+        "osVersion": "9.8.11",
+        "status": "online",
+        "criticality": "low",
+        "riskScore": 0,
+        "isInternetFacing": true,
+        "department": "Garden",
+        "regionId": "c6ae3559-1efe-49d8-9b25-57597bdbc816",
+        "region": {
+          "id": "c6ae3559-1efe-49d8-9b25-57597bdbc816",
+          "createdAt": "2026-03-19T09:27:52.885Z",
+          "updatedAt": "2026-03-19T09:27:52.885Z",
+          "name": "Toshkent viloyati",
+          "code": "TO"
+        },
+        "districtId": "68cf7d84-bbec-47a2-adde-f5313fdc338d",
+        "ownerId": null
+      },
+      {
+        "id": "5fc4ee7e-ae83-46d6-acf9-45361c4115ff",
+        "createdAt": "2026-03-19T09:31:20.028Z",
+        "updatedAt": "2026-03-19T09:31:20.028Z",
+        "assetCode": "hateful-scorpion",
+        "hostname": "pleased-solvency.net",
+        "ipAddress": "43.115.77.232",
+        "macAddress": "52:21:a3:33:0d:33",
+        "type": "cloud",
+        "os": "3.16.9",
+        "osVersion": "6.10.4",
+        "status": "online",
+        "criticality": "low",
+        "riskScore": 0,
+        "isInternetFacing": true,
+        "department": "Automotive",
+        "regionId": "c6ae3559-1efe-49d8-9b25-57597bdbc816",
+        "region": {
+          "id": "c6ae3559-1efe-49d8-9b25-57597bdbc816",
+          "createdAt": "2026-03-19T09:27:52.885Z",
+          "updatedAt": "2026-03-19T09:27:52.885Z",
+          "name": "Toshkent viloyati",
+          "code": "TO"
+        },
+        "districtId": "283e097d-6655-43da-b5bf-3c44bc41c55d",
+        "ownerId": null
+      }
+    ]
+  },
+  "byRegion": [
+    {
+      "region": "Toshkent viloyati",
+      "total": "6",
+      "avgRisk": "0.00000000000000000000",
+      "online": "6"
+    },
+    {
+      "region": "Toshkent shahri",
+      "total": "14",
+      "avgRisk": "0.00000000000000000000",
+      "online": "14"
+    }
+  ]
+}

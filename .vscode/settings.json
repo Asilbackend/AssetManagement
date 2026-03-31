@@ -1,0 +1,24 @@
+{
+    "dataworkspace.excludedProjects": [
+        "escape/escape.sqlproj"
+    ],
+    "sqltools.connections": [
+        {
+            "pgOptions": {
+                "statement_timeout": 40000,
+                "query_timeout": 40000,
+                "connectionTimeoutMillis": 40000
+            },
+            "ssh": "Disabled",
+            "previewLimit": 50,
+            "server": "localhost",
+            "port": 5432,
+            "driver": "PostgreSQL",
+            "name": "con2",
+            "database": "soc_db_assets",
+            "username": "postgres",
+            "password": "2004",
+            "connectionTimeout": 40000
+        }
+    ]
+}
